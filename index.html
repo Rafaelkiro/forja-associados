@@ -51,10 +51,49 @@ a{color:inherit}
 .facts .num{font-size:40px;color:#fff}
 .facts .g{color:#7fcf73}
 .facts small{font-size:13px;color:#b9b3ab}
-.phone{position:relative;justify-self:center;width:min(330px,100%);aspect-ratio:9/18.5;background:#0d0c0b;border-radius:44px;padding:12px;box-shadow:0 0 0 2px #2c2926,0 40px 80px -30px rgba(196,46,37,.55)}
+.phone{position:relative;width:100%;aspect-ratio:9/18.5;background:#0d0c0b;border-radius:44px;padding:12px;box-shadow:0 0 0 2px #2c2926,0 40px 80px -30px rgba(196,46,37,.55)}
 .screen{height:100%;border-radius:34px;background:#1a1816;overflow:hidden;display:flex;flex-direction:column;font-size:13px;color:#f3f0ea}
 .sb{display:flex;justify-content:space-between;padding:12px 22px 6px;font:600 12px Montserrat,sans-serif}
-.app{padding:8px 16px 0;display:flex;flex-direction:column;gap:10px;flex:1}
+.views{flex:1;min-height:0;position:relative}
+.app{position:absolute;inset:0;padding:8px 14px 12px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;scrollbar-width:none}
+.app::-webkit-scrollbar{display:none}
+.app[hidden]{display:none}
+.app h4{margin:0;font:700 16px Geist,sans-serif}
+.fchips{display:flex;gap:6px}
+.fchips button{flex:1;min-height:32px;border-radius:99px;border:1px solid #3a3632;background:transparent;color:#d8d2c8;font:600 11px Montserrat,sans-serif;cursor:pointer}
+.fchips button[aria-pressed=true]{background:#f3f0ea;color:#151413;border-color:#f3f0ea}
+.ld{cursor:pointer;border:0;width:100%;text-align:left;color:inherit;font:inherit}
+.ld:focus-visible{outline:2px solid var(--fag)}
+.ldx{display:none;background:#201d1a;border-radius:0 0 12px 12px;margin-top:-12px;padding:12px 10px 10px;font-size:11.5px;color:#cfc8bf}
+.ldx.on{display:block}
+.ldx .act{margin-top:8px;width:100%;min-height:34px;border-radius:9px;border:0;background:#2e7d32;color:#fff;font:700 12px Montserrat,sans-serif;cursor:pointer}
+.linkcard{background:linear-gradient(150deg,#C42E25,#8f1f19);border-radius:16px;padding:14px}
+.linkcard code{display:block;background:rgba(0,0,0,.25);border-radius:9px;padding:9px 10px;font:600 12px Montserrat,sans-serif;margin:8px 0;overflow-wrap:anywhere}
+.pbtn{width:100%;min-height:38px;border-radius:10px;border:0;font:700 12.5px Montserrat,sans-serif;cursor:pointer}
+.pbtn.w{background:#fff;color:#151413}
+.pbtn.g{background:#2e7d32;color:#fff}
+.pbtn.d{background:#24211e;color:#f3f0ea;text-align:left;padding:0 12px;display:flex;justify-content:space-between;align-items:center}
+.funnel{display:grid;gap:6px}
+.funnel div{display:flex;align-items:center;gap:8px;font-size:11.5px}
+.funnel i{display:block;height:22px;border-radius:6px;background:#3a2a22;position:relative}
+.funnel i b{position:absolute;left:8px;top:3px;font:400 16px "Bebas Neue",sans-serif;color:#fff}
+.funnel span{flex:none;width:72px;color:#cfc8bf}
+.gtot{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gtot div{background:#24211e;border-radius:12px;padding:10px}
+.gtot .num{font-size:24px;display:block;margin-top:2px}
+.hist{display:flex;align-items:flex-end;gap:10px;min-height:96px;padding:6px 4px 0;border-bottom:1px solid #3a3632}
+.hist div{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;line-height:1.25;text-align:center;color:#a7a19a;justify-content:flex-end;padding-bottom:4px}
+.hist i{display:block;width:100%;border-radius:5px 5px 0 0;background:#5a3a30}
+.hist .now i{background:var(--brasa2)}
+.hist .now{color:#fff;font-weight:700}
+.gl{display:flex;align-items:center;gap:8px;padding:8px 2px;border-bottom:1px solid #2c2926;font-size:11.5px}
+.gl div{flex:1;line-height:1.25}
+.gl small{color:#a7a19a;font-size:10.5px}
+.gl b.v{color:#8fd685;white-space:nowrap}
+.toast{position:absolute;left:12px;right:12px;bottom:10px;background:#f3f0ea;color:#151413;border-radius:10px;padding:9px 11px;font:600 11.5px/1.35 Montserrat,sans-serif;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:3}
+.toast.on{opacity:1;transform:none}
+.hint{display:block;text-align:center;font-size:13px;color:#b9b3ab;margin-top:14px}
+.phwrap{justify-self:center;width:min(330px,100%);display:flex;flex-direction:column;align-items:center}
 .app .hi{display:flex;justify-content:space-between;align-items:center}
 .app .hi b{font:700 16px Geist,sans-serif}
 .lvl{font:600 11px Montserrat,sans-serif;background:rgba(240,138,60,.16);color:var(--fag);border-radius:99px;padding:4px 10px}
@@ -77,8 +116,12 @@ a{color:inherit}
 .kA{background:var(--brasa);color:#fff}
 .kB{background:var(--fag);color:#2a1407}
 .kC{background:var(--cinza);color:#151413}
-.tab{display:flex;justify-content:space-around;padding:10px 6px 14px;border-top:1px solid #2c2926;margin-top:auto;font-size:10.5px;color:#a7a19a}
-.tab span:first-child{color:var(--brasa2);font-weight:700}
+.tab{display:grid;grid-template-columns:repeat(4,1fr);padding:4px 4px 10px;border-top:1px solid #2c2926;background:#1a1816;position:relative;z-index:2}
+.tab button{min-height:46px;border:0;background:transparent;color:#a7a19a;font:600 10.5px Montserrat,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:10px}
+.tab button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab button[aria-selected=true]{color:var(--brasa2);font-weight:700}
+.tab button:focus-visible{outline:2px solid var(--fag);outline-offset:-2px}
+@media(prefers-reduced-motion:no-preference){.tab.pulse button:not([aria-selected=true]){animation:pulse 1.6s ease-in-out 2}@keyframes pulse{50%{color:#f3f0ea}}}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .why article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .ico{width:46px;height:46px;border-radius:12px;background:color-mix(in srgb,var(--brasa) 12%,transparent);display:grid;place-items:center;margin-bottom:14px}
@@ -176,7 +219,7 @@ form input:focus-visible,form select:focus-visible{outline:2px solid var(--fag);
 .join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
 footer{font-size:13px;color:#8c8780;border-top:1px solid #2c2926}
 @media(max-width:900px){.hero,.pact,.join{grid-template-columns:minmax(0,1fr)}.why,.levels,.got{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.steps li::after{display:none}.calcbox{grid-template-columns:minmax(0,1fr)}.res{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
-@media(max-width:600px){.ways{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.grid{gap:10px 6px;grid-template-columns:76px repeat(3,minmax(0,1fr))}.grid .r{font-size:13px}.stp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stp input{grid-column:1/3;grid-row:1;min-height:44px;border-bottom:1px solid var(--line)}.stp button{min-height:44px;font-size:20px}.grid .r small{display:none}.legend{grid-template-columns:minmax(0,1fr);gap:8px}.grid .h .ct{display:none}.cv .ea{display:none}.cv{font-size:11.5px;white-space:normal;line-height:1.25}.phone{width:min(300px,92%)}.facts{gap:20px}}
+@media(max-width:600px){.ways{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.grid{gap:10px 6px;grid-template-columns:76px repeat(3,minmax(0,1fr))}.grid .r{font-size:13px}.stp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stp input{grid-column:1/3;grid-row:1;min-height:44px;border-bottom:1px solid var(--line)}.stp button{min-height:44px;font-size:20px}.grid .r small{display:none}.legend{grid-template-columns:minmax(0,1fr);gap:8px}.grid .h .ct{display:none}.cv .ea{display:none}.cv{font-size:11.5px;white-space:normal;line-height:1.25}.phwrap{width:min(300px,92%)}.facts{gap:20px}}
 @media(prefers-reduced-motion:no-preference){.bal .num{transition:color .3s}.phone{animation:rise .9s ease-out both}@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}}
 </style>
 </head>
@@ -196,19 +239,48 @@ footer{font-size:13px;color:#8c8780;border-top:1px solid #2c2926}
         <div><b class="num">0</b><small>metas, chefe ou horário</small></div>
       </div>
     </div>
+    <div class="phwrap">
     <div class="phone" aria-label="Exemplo do aplicativo do associado">
       <div class="screen">
         <div class="sb"><span>9:41</span><span>forja</span></div>
-        <div class="app">
+        <div class="views">
+        <div class="app" id="v-inicio" role="tabpanel" aria-label="Início">
           <div class="hi"><b>Oi, Camila</b><span class="lvl">Nível Fagulha</span></div>
           <div class="bal"><small>A receber este mês</small><b class="num" id="appbal">R$ 2.600</b><div class="brk"><span>R$ 2.200 dos seus leads</span><span>R$ 400 de reativação</span></div><small style="display:block;margin-top:8px">7 de 10 contratos · faltam 3 para o nível Brasa</small><div class="bar"><i></i></div></div>
           <div class="mini"><div><small class="soft">Leads</small><b class="num">12</b></div><div><small class="soft">Fechados</small><b class="num g">7</b></div><div><small class="soft">Conversão</small><b class="num">58%</b></div></div>
-          <div class="ld"><span class="t kA">A</span><div><b>Casa Lume Têxtil</b><br><small>Seu lead · proposta enviada</small></div><span class="st" style="background:rgba(240,138,60,.18);color:#F08A3C">Proposta</span></div>
-          <div class="ld"><span class="t kB">B</span><div><b>Doce Serra Alimentos</b><br><small>Reativação · respondeu ontem</small></div><span class="st" style="background:rgba(255,255,255,.08)">Conversa</span></div>
-          <div class="ld"><span class="t kC">C</span><div><b>Ateliê Raiz</b><br><small>Seu lead · contrato assinado</small></div><span class="st" style="background:rgba(58,122,51,.25);color:#8fd685">Fechado</span></div>
+          <div class="ld" style="cursor:default"><span class="t kA">A</span><div><b>Casa Lume Têxtil</b><br><small>Seu lead · proposta enviada</small></div><span class="st" style="background:rgba(240,138,60,.18);color:#F08A3C">Proposta</span></div>
+          <div class="ld" style="cursor:default"><span class="t kB">B</span><div><b>Doce Serra Alimentos</b><br><small>Reativação · respondeu ontem</small></div><span class="st" style="background:rgba(255,255,255,.08)">Conversa</span></div>
+          <div class="ld" style="cursor:default"><span class="t kC">C</span><div><b>Ateliê Raiz</b><br><small>Seu lead · contrato assinado</small></div><span class="st" style="background:rgba(58,122,51,.25);color:#8fd685">Fechado</span></div>
         </div>
-        <div class="tab"><span>Início</span><span>Leads</span><span>Meu link</span><span>Ganhos</span></div>
+          <div class="app" id="v-leads" role="tabpanel" aria-label="Leads" hidden>
+            <h4>Seus leads</h4>
+            <div class="fchips" id="lf"><button type="button" data-f="all" aria-pressed="true">Todos 12</button><button type="button" data-f="seu" aria-pressed="false">Seus 8</button><button type="button" data-f="re" aria-pressed="false">Reativação 4</button></div>
+            <div id="llist" style="display:grid;gap:8px"></div>
+          </div>
+          <div class="app" id="v-link" role="tabpanel" aria-label="Meu link" hidden>
+            <h4>Meu link de diagnóstico</h4>
+            <div class="linkcard"><small>Quem entra por aqui fica registrado no seu nome</small><code id="mylink">assessoriaforja.com.br/?a=camila</code><button class="pbtn w" type="button" id="cp">Copiar link</button></div>
+            <button class="pbtn g" type="button" data-toast="No app de verdade, isso abre o WhatsApp com o seu link e um texto pronto.">Compartilhar no WhatsApp</button>
+            <small class="soft">Seu link nos últimos 30 dias</small>
+            <div class="funnel"><div><span>Cliques</span><i style="width:100%"><b>48</b></i></div><div><span>Diagnósticos</span><i style="width:42%;background:#7a3a2a"><b>9</b></i></div><div><span>Contratos</span><i style="width:24%;background:var(--brasa)"><b>5</b></i></div></div>
+            <small class="soft">Materiais prontos para divulgar</small>
+            <button class="pbtn d" type="button" data-toast="Aqui ficam os posts aprovados com a marca Forja, prontos para baixar.">Posts para o Instagram<span>›</span></button>
+            <button class="pbtn d" type="button" data-toast="Uma apresentação curta da Forja para mostrar ao seu contato.">Apresentação da Forja<span>›</span></button>
+            <button class="pbtn d" type="button" data-toast="O roteiro de conversa para cada tipo de cliente (A, B e C).">Roteiros por classe<span>›</span></button>
+          </div>
+          <div class="app" id="v-ganhos" role="tabpanel" aria-label="Ganhos" hidden>
+            <h4>Seus ganhos</h4>
+            <div class="gtot"><div><small class="soft">Liberado</small><b class="num" style="color:#8fd685" id="glib"></b></div><div><small class="soft">Aguardando</small><b class="num" id="gagu"></b></div></div>
+            <div class="hist" aria-label="Ganhos por mês"><div><i style="height:16px"></i>Out<br>R$ 800</div><div><i style="height:30px"></i>Nov<br>R$ 1.450</div><div class="now"><i style="height:52px"></i>Dez<br>R$ 2.600</div></div>
+            <small class="soft">Contratos deste mês · liberado após a 1ª mensalidade do cliente</small>
+            <div id="glist"></div>
+          </div>
+        </div>
+        <div class="tab" role="tablist" aria-label="Telas do app" id="tabs"><button type="button" role="tab" data-v="inicio" aria-selected="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</button><button type="button" role="tab" data-v="leads" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3 2.6 3 6"/></svg>Leads</button><button type="button" role="tab" data-v="link" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Meu link</button><button type="button" role="tab" data-v="ganhos" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 15h2"/></svg>Ganhos</button></div>
+        <div class="toast" id="toast" role="status"></div>
       </div>
+    </div>
+    <span class="hint">Toque nas abas e explore o app do associado</span>
     </div>
   </div>
 </div>
@@ -377,6 +449,37 @@ grid.addEventListener('input',()=>{unpress();upd()});
 grid.addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const inp=$(b.dataset.t);inp.value=Math.min(99,Math.max(0,val(b.dataset.t)+(+b.dataset.d)));unpress();upd()});
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{const p=P[b.dataset.p];T.forEach((t,i)=>{$('r'+t.k).value=p.r[i];$('o'+t.k).value=p.o[i]});unpress();b.setAttribute('aria-pressed',b.dataset.p==='0'?'false':'true');upd()}));
 upd();
+
+const AL=[
+{n:'Vértice Ferramentas',k:'A',o:'seu',st:'Fechado',d:'Indústria de ferramentas · contrato assinado'},
+{n:'Bravo Pet Indústria',k:'A',o:'seu',st:'Fechado',d:'Marca própria de petiscos · contrato assinado'},
+{n:'Moinho Bom Grão',k:'B',o:'seu',st:'Fechado',d:'Distribuidora de grãos · contrato assinado'},
+{n:'Trama Couros',k:'B',o:'seu',st:'Fechado',d:'Fábrica de bolsas · contrato assinado'},
+{n:'Ateliê Raiz',k:'C',o:'seu',st:'Fechado',d:'Loja de cerâmica · contrato assinado'},
+{n:'Norte Cosméticos',k:'A',o:'re',st:'Fechado',d:'Voltou a conversar e fechou'},
+{n:'Pedra Lisa Utilidades',k:'B',o:'re',st:'Fechado',d:'Voltou a conversar e fechou'},
+{n:'Casa Lume Têxtil',k:'A',o:'seu',st:'Proposta',d:'Proposta enviada ontem. Próximo passo: ligar quinta.'},
+{n:'Doce Serra Alimentos',k:'B',o:'re',st:'Conversa',d:'Respondeu ontem. Próximo passo: marcar o diagnóstico.'},
+{n:'Ferro & Fio Decor',k:'B',o:'seu',st:'Novo',d:'Entrou pelo seu link hoje. Próximo passo: primeiro contato.'},
+{n:'Sabor do Vale',k:'C',o:'re',st:'Conversa',d:'Pediu para falar semana que vem.'},
+{n:'Ótica Clara',k:'C',o:'seu',st:'Diagnóstico',d:'Diagnóstico marcado com o time da Forja.'}];
+const ST={Fechado:'background:rgba(58,122,51,.25);color:#8fd685',Proposta:'background:rgba(240,138,60,.18);color:#F08A3C',Conversa:'background:rgba(255,255,255,.08)','Diagnóstico':'background:rgba(226,88,76,.2);color:#ff9a8f',Novo:'background:#f3f0ea;color:#151413'};
+const CV={A:4500,B:3500,C:3500},OW={A:500,B:400,C:400};
+const com=l=>l.o==='seu'?OW[l.k]:CV[l.k]*.05;
+const toastEl=$('toast');let tt=0;
+const toast=m=>{toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),2600)};
+const drawLeads=f=>{$('llist').innerHTML=AL.filter(l=>f==='all'||l.o===f).map((l,i)=>`<div><button type="button" class="ld" data-i="${AL.indexOf(l)}" aria-expanded="false"><span class="t k${l.k}">${l.k}</span><div><b>${l.n}</b><br><small>${l.o==='seu'?'Seu lead':'Reativação'}</small></div><span class="st" style="${ST[l.st]}">${l.st}</span></button><div class="ldx">${l.d}<br>Comissão se fechar: <b style="color:#8fd685">${brl(com(l))}</b>${l.st==='Fechado'?'':'<button type="button" class="act" data-toast="No app de verdade, isso abre a conversa no WhatsApp com o roteiro da classe '+l.k+'.">Abrir conversa</button>'}</div></div>`).join('')};
+drawLeads('all');
+$('lf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('lf').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawLeads(b.dataset.f)});
+$('llist').addEventListener('click',e=>{const b=e.target.closest('.ld');if(!b)return;const x=b.nextElementSibling,on=!x.classList.contains('on');x.classList.toggle('on',on);b.setAttribute('aria-expanded',on)});
+const fe=AL.filter(l=>l.st==='Fechado');let lib=0,agu=0;
+$('glist').innerHTML=fe.map((l,i)=>{const v=com(l),ok=i%2===0;ok?lib+=v:agu+=v;return `<div class="gl"><span class="t k${l.k}" style="width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font:400 15px 'Bebas Neue',sans-serif">${l.k}</span><div><b>${l.n}</b><br><small>${l.o==='seu'?'Captação própria':'Reativação 5%'} · ${ok?'liberado':'aguardando'}</small></div><b class="v">${brl(v)}</b></div>`}).join('')+`<div class="gl" style="border:0"><div><b>Total do mês</b></div><b class="v">${brl(lib+agu)}</b></div>`;
+$('glib').textContent=brl(lib);$('gagu').textContent=brl(agu);
+const tabsEl=$('tabs');
+tabsEl.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;tabsEl.classList.remove('pulse');tabsEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.views .app').forEach(v=>v.hidden=v.id!=='v-'+b.dataset.v);document.getElementById('v-'+b.dataset.v).scrollTop=0});
+document.querySelector('.phone').addEventListener('click',e=>{const t=e.target.closest('[data-toast]');if(t)toast(t.dataset.toast)});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('https://'+$('mylink').textContent)}catch(_){}$('cp').textContent='Link copiado';toast('Link copiado. No app de verdade, é o seu link pessoal.');setTimeout(()=>$('cp').textContent='Copiar link',2200)});
+setTimeout(()=>tabsEl.classList.add('pulse'),1500);
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
 }
 </script>
