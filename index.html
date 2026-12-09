@@ -200,8 +200,8 @@ footer{font-size:13px;color:#8c8780;border-top:1px solid #2c2926}
       <div class="screen">
         <div class="sb"><span>9:41</span><span>forja</span></div>
         <div class="app">
-          <div class="hi"><b>Oi, Camila</b><span class="lvl">Nível Brasa</span></div>
-          <div class="bal"><small>A receber este mês</small><b class="num" id="appbal">R$ 2.600</b><div class="brk"><span>R$ 2.200 dos seus leads</span><span>R$ 400 de reativação</span></div><small style="display:block;margin-top:8px">7 de 10 contratos · faltam 3 para o nível Forja</small><div class="bar"><i></i></div></div>
+          <div class="hi"><b>Oi, Camila</b><span class="lvl">Nível Fagulha</span></div>
+          <div class="bal"><small>A receber este mês</small><b class="num" id="appbal">R$ 2.600</b><div class="brk"><span>R$ 2.200 dos seus leads</span><span>R$ 400 de reativação</span></div><small style="display:block;margin-top:8px">7 de 10 contratos · faltam 3 para o nível Brasa</small><div class="bar"><i></i></div></div>
           <div class="mini"><div><small class="soft">Leads</small><b class="num">12</b></div><div><small class="soft">Fechados</small><b class="num g">7</b></div><div><small class="soft">Conversão</small><b class="num">58%</b></div></div>
           <div class="ld"><span class="t kA">A</span><div><b>Casa Lume Têxtil</b><br><small>Seu lead · proposta enviada</small></div><span class="st" style="background:rgba(240,138,60,.18);color:#F08A3C">Proposta</span></div>
           <div class="ld"><span class="t kB">B</span><div><b>Doce Serra Alimentos</b><br><small>Reativação · respondeu ontem</small></div><span class="st" style="background:rgba(255,255,255,.08)">Conversa</span></div>
@@ -258,7 +258,7 @@ footer{font-size:13px;color:#8c8780;border-top:1px solid #2c2926}
       <b class="num" id="total">R$ 0</b>
       <div class="sbar" aria-hidden="true"><i class="o" id="bo"></i><i class="re" id="br"></i></div>
       <div class="leg"><div><span><i style="background:var(--brasa)"></i>Captação própria</span><b id="so">R$ 0</b></div><div><span><i style="background:var(--fag)"></i>Reativação (5%)</span><b id="sr">R$ 0</b></div><div><span>Contratos fechados</span><b id="sn">0</b></div></div>
-      <div class="lvbox"><span class="fl" id="lvf">B</span><div style="flex:1"><b id="lvn">Nível Brasa</b><small id="lvt"></small><div class="lvb"><i id="lvb"></i></div></div></div>
+      <div class="lvbox"><span class="fl" id="lvf">F</span><div style="flex:1"><b id="lvn">Nível Fagulha</b><small id="lvt"></small><div class="lvb"><i id="lvb"></i></div></div></div>
       <p class="nudge" id="nudge"></p>
       <p class="tiny" style="margin:0">Simulação. O ganho depende dos contratos que de fato fecham; a Forja não promete renda.</p>
     </div>
@@ -293,8 +293,8 @@ footer{font-size:13px;color:#8c8780;border-top:1px solid #2c2926}
   <p class="soft">Três níveis. Você sobe com contratos fechados e nunca desce.</p>
   <div class="levels">
     <div class="lv"><span class="flame" style="background:var(--fag)"></span><h3>Fagulha</h3><p class="req">Ao entrar</p><ul><li>Seu link próprio</li><li>Lote de 20 leads de reativação</li><li>5% na reativação e até R$ 500 na captação própria</li></ul></div>
-    <div class="lv"><span class="flame" style="background:var(--brasa2)"></span><h3>Brasa</h3><p class="req">A partir de 3 contratos</p><ul><li>Lotes maiores e leads mais recentes</li><li>Comissão maior nas duas formas</li><li>Seu caso contado no grupo</li></ul></div>
-    <div class="lv"><span class="flame" style="background:var(--brasa)"></span><h3>Forja</h3><p class="req">A partir de 10 contratos</p><ul><li>Maior comissão do programa</li><li>Bônus enquanto o cliente fica</li><li>Conversa direta com os sócios</li></ul></div>
+    <div class="lv"><span class="flame" style="background:var(--brasa2)"></span><h3>Brasa</h3><p class="req">A partir de 10 contratos</p><ul><li>Lotes maiores e leads mais recentes</li><li>Comissão maior nas duas formas</li><li>Seu caso contado no grupo</li></ul></div>
+    <div class="lv"><span class="flame" style="background:var(--brasa)"></span><h3>Forja</h3><p class="req">A partir de 20 contratos</p><ul><li>Maior comissão do programa</li><li>Bônus enquanto o cliente fica</li><li>Conversa direta com os sócios</li></ul></div>
   </div>
 </div>
 </section>
@@ -355,7 +355,7 @@ const row=(id,label,sub,vals)=>`<span class="r">${label}<small>${sub}</small></s
 grid.insertAdjacentHTML('beforeend',row('o','Captação própria','Comissão fixa por contrato',P[2].o)+row('r','Reativação','5% do valor do contrato',P[2].r));
 const $=id=>document.getElementById(id);
 const val=id=>Math.min(99,Math.max(0,Math.floor(+$(id).value||0)));
-const LV=[{n:'Fagulha',min:0,c:'var(--fag)'},{n:'Brasa',min:3,c:'var(--brasa2)'},{n:'Forja',min:10,c:'var(--brasa)'}];
+const LV=[{n:'Fagulha',min:0,c:'var(--fag)'},{n:'Brasa',min:10,c:'var(--brasa2)'},{n:'Forja',min:20,c:'var(--brasa)'}];
 const still=matchMedia('(prefers-reduced-motion: reduce)');
 let shown=0,raf=0;
 const count=to=>{cancelAnimationFrame(raf);if(still.matches){shown=to;$('total').textContent=brl(to);return}const from=shown,t0=performance.now();const step=now=>{const k=Math.min(1,(now-t0)/450),e=1-(1-k)**3;shown=from+(to-from)*e;$('total').textContent=brl(shown);if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
