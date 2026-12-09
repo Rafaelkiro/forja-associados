@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Associados Forja</title>
+<meta name="claude:search" content="Página de convite para o programa de associados de uma assessoria de marketplace. Explica as duas formas de ganhar comissão, tem uma calculadora de ganhos por contrato, mostra o aplicativo do associado num celular, os níveis do programa, perguntas frequentes e um formulário de interesse. Visual em carvão com brasa, parecido com uma landing page de programa de parceiros ou afiliados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geist:wght@500;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE convite caloroso, de quem chama para o time; orgulho de ofício, zero promessa de renda fácil
+   IDEA a oficina: o associado é chamado para dentro da forja, perto da brasa
+   PICTURE o app do associado num celular, aceso em brasa, com saldo, nível e leads
+   COLOUR carvão de fundo nas faixas fortes, creme nas faixas de leitura, brasa como acento, verde só para dinheiro
+   TYPE Geist nos títulos, Montserrat no texto, Bebas Neue nos números
+   LAYOUT hero com texto e celular; faixas alternando carvão e creme; no celular: título, aparelho, botão */
+:root{color-scheme:light dark;--bg:light-dark(#F3F0EA,#151413);--ink:light-dark(#151413,#F3F0EA);--soft:light-dark(#5f5a54,#b9b3ab);--line:light-dark(#dcd5c9,#34312e);--card:light-dark(#fff,#1e1c1a);--brasa:#C42E25;--brasa2:#E2584C;--fag:#F08A3C;--cinza:#8C8780;--verde:light-dark(#3A7A33,#6fb865);--carvao:#151413;--creme:#F3F0EA}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Geist,Montserrat,sans-serif;letter-spacing:-.02em;line-height:1.06;margin:0}
+h1{font-size:clamp(36px,5.6vw,60px);text-wrap:balance;font-weight:800}
+h2{font-size:clamp(28px,3.8vw,42px);text-wrap:balance;margin-bottom:14px}
+h3{font-size:20px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.num{font-family:"Bebas Neue",Impact,sans-serif;line-height:1;letter-spacing:.01em;white-space:nowrap}
+.dark{background:var(--carvao);color:var(--creme)}
+.dark .soft{color:#b9b3ab}
+.soft{color:var(--soft)}
+.logo{font:800 22px Geist,sans-serif;display:inline-flex;align-items:flex-end;gap:2px}
+.logo i{width:8px;height:8px;background:var(--brasa2);display:inline-block;margin-bottom:6px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:clamp(28px,5vw,56px)}
+.topbar span{font-size:14px;color:#b9b3ab}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;background:var(--brasa);color:#fff;font:700 16px Montserrat,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#d8382e}
+.btn:focus-visible{outline:3px solid var(--fag);outline-offset:2px}
+.ghost{background:transparent;border:1px solid #4a4642;color:var(--creme)}
+.ghost:hover{background:#26231f}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center;position:relative}
+.hero::before{content:"";position:absolute;right:-10%;top:-20%;width:70%;aspect-ratio:1;background:radial-gradient(circle,rgba(226,88,76,.30),rgba(196,46,37,.08) 45%,transparent 70%);pointer-events:none}
+.hero .lede{font-size:clamp(17px,1.6vw,19px);color:#d8d2c8;margin-top:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid #34312e}
+.facts div{display:flex;flex-direction:column}
+.facts .num{font-size:40px;color:#fff}
+.facts .g{color:#7fcf73}
+.facts small{font-size:13px;color:#b9b3ab}
+.phone{position:relative;justify-self:center;width:min(330px,100%);aspect-ratio:9/18.5;background:#0d0c0b;border-radius:44px;padding:12px;box-shadow:0 0 0 2px #2c2926,0 40px 80px -30px rgba(196,46,37,.55)}
+.screen{height:100%;border-radius:34px;background:#1a1816;overflow:hidden;display:flex;flex-direction:column;font-size:13px;color:#f3f0ea}
+.sb{display:flex;justify-content:space-between;padding:12px 22px 6px;font:600 12px Montserrat,sans-serif}
+.app{padding:8px 16px 0;display:flex;flex-direction:column;gap:10px;flex:1}
+.app .hi{display:flex;justify-content:space-between;align-items:center}
+.app .hi b{font:700 16px Geist,sans-serif}
+.lvl{font:600 11px Montserrat,sans-serif;background:rgba(240,138,60,.16);color:var(--fag);border-radius:99px;padding:4px 10px}
+.bal{background:linear-gradient(150deg,#C42E25,#8f1f19);border-radius:16px;padding:14px}
+.bal small{opacity:.85}
+.bal .num{font-size:42px;display:block;margin:2px 0}
+.bar{height:6px;border-radius:9px;background:rgba(255,255,255,.22);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:70%;background:#fff;border-radius:9px}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.mini div{background:#24211e;border-radius:12px;padding:10px}
+.mini small{display:block;font-size:11px}
+.mini .num{font-size:30px;display:block;margin-top:2px}
+.mini .g{color:#8fd685}
+.brk{display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;margin-top:6px;opacity:.95}
+.ld{display:flex;align-items:center;gap:10px;background:#24211e;border-radius:12px;padding:9px 10px}
+.ld .t{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;font:400 17px "Bebas Neue",sans-serif;flex:none}
+.ld div{flex:1;line-height:1.25}
+.ld small{color:#a7a19a;font-size:11px}
+.st{font-size:10.5px;font-weight:700;border-radius:99px;padding:3px 8px;white-space:nowrap}
+.kA{background:var(--brasa);color:#fff}
+.kB{background:var(--fag);color:#2a1407}
+.kC{background:var(--cinza);color:#151413}
+.tab{display:flex;justify-content:space-around;padding:10px 6px 14px;border-top:1px solid #2c2926;margin-top:auto;font-size:10.5px;color:#a7a19a}
+.tab span:first-child{color:var(--brasa2);font-weight:700}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.why article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.ico{width:46px;height:46px;border-radius:12px;background:color-mix(in srgb,var(--brasa) 12%,transparent);display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:24px;height:24px;stroke:var(--brasa);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.why p{margin:8px 0 0;font-size:15px;color:var(--soft)}
+.ways{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:28px}
+.way{border-radius:16px;padding:26px;border:1px solid #34312e;background:#1e1c1a;display:flex;flex-direction:column}
+.way.own{background:linear-gradient(160deg,#C42E25,#7e1b15);border:0}
+.way small{font-weight:600;color:#d8d2c8}
+.way h3{font-size:24px;margin:6px 0 10px}
+.way .num{font-size:clamp(52px,7vw,76px);color:#fff;margin-top:auto;padding-top:16px}
+.way .per{font-size:14px;color:#e9e2d8}
+.rates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px;border-top:1px solid rgba(255,255,255,.18)}
+.rates div{padding:10px 0 0;display:flex;flex-direction:column;gap:2px}
+.rates span{font-size:12px;color:#d8d2c8}
+.rates b{font:400 26px/1 "Bebas Neue",sans-serif;color:#fff;white-space:nowrap}
+.way p{color:#d8d2c8;font-size:15px}
+.calcbox{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px);margin-top:28px}
+.grid{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:12px 10px;align-items:start}
+.grid .h{align-self:end}
+.grid .r{align-self:start;padding-top:14px}
+.grid .h{font-size:13px;font-weight:700;color:var(--ink);text-align:center;line-height:1.3}
+.grid .h small{display:block;font-weight:500;color:var(--soft);font-size:11.5px;white-space:nowrap}
+.grid .r{font-size:14px;font-weight:700;line-height:1.25}
+.grid .r small{display:block;font-weight:500;color:var(--soft);font-size:12px}
+.stp{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.stp button{min-height:52px;border:0;background:transparent;color:var(--ink);font:700 22px Montserrat,sans-serif;cursor:pointer}
+.stp button:hover{background:color-mix(in srgb,var(--brasa) 14%,transparent);color:var(--brasa2)}
+.stp button:focus-visible{outline:2px solid var(--brasa);outline-offset:-2px}
+.stp input{width:100%;min-height:52px;font:700 20px Montserrat,sans-serif;text-align:center;border:0;background:transparent;color:var(--ink);-moz-appearance:textfield}
+.stp input::-webkit-inner-spin-button,.stp input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.stp input:focus-visible{outline:2px solid var(--brasa);outline-offset:-2px}
+.cv{display:block;text-align:center;font-size:12.5px;font-weight:700;color:var(--verde);margin-top:4px;white-space:nowrap}
+.cv.z{color:var(--soft);font-weight:500}
+.res{border-left:1px solid var(--line);padding-left:24px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.res .num{font-size:clamp(56px,8vw,88px);color:var(--verde)}
+.sbar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--line);margin:12px 0 8px}
+.sbar i{display:block;height:100%;transition:width .35s ease}
+.sbar .o{background:var(--brasa)}
+.sbar .re{background:var(--fag)}
+.leg{display:grid;gap:6px;font-size:14px}
+.leg div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.leg b{white-space:nowrap}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+.lvbox{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px;border-radius:12px;background:color-mix(in srgb,var(--fag) 10%,transparent)}
+.lvbox .fl{width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font:400 20px "Bebas Neue",sans-serif}
+.lvbox b{display:block;font-size:15px}
+.lvbox small{color:var(--soft);font-size:13px}
+.lvb{height:6px;border-radius:9px;background:var(--line);margin-top:6px;overflow:hidden}
+.lvb i{display:block;height:100%;background:var(--brasa);border-radius:9px;transition:width .35s ease}
+.nudge{margin-top:12px;font-size:14px;padding:12px;border-radius:12px;border:1px dashed var(--brasa2)}
+.nudge b{color:var(--brasa2);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:pointer}
+.chip:hover,.chip:focus-visible{border-color:var(--brasa);outline:none}
+.chip[aria-pressed=true]{background:var(--brasa);border-color:var(--brasa);color:#fff}
+.tiny{font-size:13px;color:var(--soft);margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;counter-reset:s}
+.steps li{list-style:none;padding:0 18px 0 0;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brasa);color:#fff;font:400 26px "Bebas Neue",sans-serif;margin-bottom:14px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:22px;left:44px;right:0;height:2px;background:repeating-linear-gradient(90deg,#4a4642 0 8px,transparent 8px 14px)}
+.steps li:last-child::after{display:none}
+.steps p{font-size:15px;color:#b9b3ab;margin-top:6px}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.lv{border-radius:16px;padding:22px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
+.lv .flame{position:absolute;right:-20px;top:-20px;width:120px;height:120px;border-radius:50%;opacity:.18}
+.lv h3{font-size:26px}
+.lv .req{font-size:14px;color:var(--soft);margin:2px 0 14px}
+.lv ul{margin:0;padding-left:18px;font-size:15px}
+.lv li{margin-bottom:6px}
+.got{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;margin-top:24px}
+.got div{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid #34312e}
+.got b{display:block;color:#fff}
+.got span{font-size:14px;color:#b9b3ab}
+.dot{width:10px;height:10px;background:var(--brasa2);flex:none;margin-top:7px}
+.pact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.pact ul{padding-left:0;list-style:none;margin:0}
+.pact li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+.pact li::before{content:"";position:absolute;left:4px;top:20px;width:10px;height:10px;background:var(--brasa)}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px;list-style-position:outside}
+summary:focus-visible{outline:2px solid var(--brasa);outline-offset:2px}
+details p{color:var(--soft)}
+form{display:grid;gap:14px;background:#1e1c1a;border:1px solid #34312e;border-radius:18px;padding:clamp(18px,3vw,30px)}
+form label{font-size:14px;font-weight:600;color:#d8d2c8;display:grid;gap:6px}
+form input,form select{min-height:50px;font:500 16px Montserrat,sans-serif;padding:0 14px;border-radius:10px;border:1px solid #4a4642;background:#151413;color:#f3f0ea;width:100%}
+form input:focus-visible,form select:focus-visible{outline:2px solid var(--fag);outline-offset:1px}
+.ok{display:none;background:rgba(58,122,51,.18);border:1px solid #3A7A33;border-radius:10px;padding:14px;color:#cfe9c9}
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+footer{font-size:13px;color:#8c8780;border-top:1px solid #2c2926}
+@media(max-width:900px){.hero,.pact,.join{grid-template-columns:minmax(0,1fr)}.why,.levels,.got{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.steps li::after{display:none}.calcbox{grid-template-columns:minmax(0,1fr)}.res{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
+@media(max-width:600px){.ways{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.grid{gap:10px 6px;grid-template-columns:76px repeat(3,minmax(0,1fr))}.grid .r{font-size:13px}.stp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stp input{grid-column:1/3;grid-row:1;min-height:44px;border-bottom:1px solid var(--line)}.stp button{min-height:44px;font-size:20px}.grid .r small{display:none}.grid .h .ct{display:none}.cv .ea{display:none}.cv{font-size:11.5px;white-space:normal;line-height:1.25}.phone{width:min(300px,92%)}.facts{gap:20px}}
+@media(prefers-reduced-motion:no-preference){.bal .num{transition:color .3s}.phone{animation:rise .9s ease-out both}@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}}
+</style>
+</head>
+<body>
+
+<header class="band dark">
+<div class="wrap">
+  <div class="topbar"><span class="logo">forja<i></i></span><span>Programa de Associados</span></div>
+  <div class="hero">
+    <div>
+      <h1>Traga quem faz o produto. A gente faz vender. E a conquista é dos dois.</h1>
+      <p class="lede">O associado Forja leva para a nossa oficina marcas, indústrias e lojas que querem vender em marketplace. A Forja opera a conta do cliente todo dia, e você recebe por cada contrato que nasce da sua conversa.</p>
+      <div class="cta"><a class="btn" href="#entrar">Quero ser associado</a><a class="btn ghost" href="#calculadora">Calcular quanto eu ganho</a></div>
+      <div class="facts">
+        <div><b class="num g">até R$ 500</b><small>por contrato que você traz</small></div>
+        <div><b class="num">5%</b><small>por contrato que você reativa</small></div>
+        <div><b class="num">0</b><small>metas, chefe ou horário</small></div>
+      </div>
+    </div>
+    <div class="phone" aria-label="Exemplo do aplicativo do associado">
+      <div class="screen">
+        <div class="sb"><span>9:41</span><span>forja</span></div>
+        <div class="app">
+          <div class="hi"><b>Oi, Camila</b><span class="lvl">Nível Brasa</span></div>
+          <div class="bal"><small>A receber este mês</small><b class="num" id="appbal">R$ 2.600</b><div class="brk"><span>R$ 2.200 dos seus leads</span><span>R$ 400 de reativação</span></div><small style="display:block;margin-top:8px">7 de 10 contratos · faltam 3 para o nível Forja</small><div class="bar"><i></i></div></div>
+          <div class="mini"><div><small class="soft">Leads</small><b class="num">12</b></div><div><small class="soft">Fechados</small><b class="num g">7</b></div><div><small class="soft">Conversão</small><b class="num">58%</b></div></div>
+          <div class="ld"><span class="t kA">A</span><div><b>Casa Lume Têxtil</b><br><small>Seu lead · proposta enviada</small></div><span class="st" style="background:rgba(240,138,60,.18);color:#F08A3C">Proposta</span></div>
+          <div class="ld"><span class="t kB">B</span><div><b>Doce Serra Alimentos</b><br><small>Reativação · respondeu ontem</small></div><span class="st" style="background:rgba(255,255,255,.08)">Conversa</span></div>
+          <div class="ld"><span class="t kC">C</span><div><b>Ateliê Raiz</b><br><small>Seu lead · contrato assinado</small></div><span class="st" style="background:rgba(58,122,51,.25);color:#8fd685">Fechado</span></div>
+        </div>
+        <div class="tab"><span>Início</span><span>Leads</span><span>Meu link</span><span>Ganhos</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+  <h2>Ser associado é fazer parte do time, não vender para ele</h2>
+  <p class="soft">Você não é um indicador solto. Você entra na Forja: com nome, aplicativo, treinamento e gente do lado.</p>
+  <div class="why">
+    <article><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z"/></svg></div><h3>Você entra com um serviço forte na mão</h3><p>Diagnóstico, estruturação, anúncios e escala, feitos por um time que opera Mercado Livre, Shopee e TikTok Shop todo dia. Você não precisa saber operar. Precisa saber quem precisa.</p></article>
+    <article><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 3-6 6-6s6 2.5 6 6M15 14.5c3 0 6 2 6 5"/></svg></div><h3>Você nunca vende sozinho</h3><p>O time da Forja entra na conversa com você, faz o diagnóstico do cliente e cuida da entrega. Você abre a porta; a gente atravessa junto.</p></article>
+    <article><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 16V9M11 16V5M16 16v-6"/></svg></div><h3>Você vê cada real que tem a receber</h3><p>Tudo no aplicativo: seus leads, a etapa de cada um, o que fechou e o que está para cair na conta. Sem planilha perdida, sem "depois eu vejo".</p></article>
+  </div>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+  <h2>Duas formas de ganhar, e você escolhe o ritmo</h2>
+  <p class="soft">Use uma, use as duas. Muita gente começa reativando e descobre que tem mais contatos do que imaginava.</p>
+  <div class="ways">
+    <div class="way"><small>Lead da Forja</small><h3>Reativação</h3><p>A Forja te passa um lote de empresas que já pediram diagnóstico e esfriaram. Você retoma a conversa, em nome da Forja, com o roteiro pronto.</p><b class="num">5%</b><span class="per">do valor de cada contrato fechado</span><div class="rates"><div><span>Classe A</span><b>R$ 225</b></div><div><span>Classe B</span><b>R$ 175</b></div><div><span>Classe C</span><b>R$ 175</b></div></div></div>
+    <div class="way own"><small>Lead seu</small><h3>Captação própria</h3><p>Você traz o cliente do seu jeito: rede de contatos, indicação, visita, redes sociais. O lead entra pelo seu link e fica registrado no seu nome.</p><b class="num">até R$ 500</b><span class="per">de comissão fixa por contrato fechado</span><div class="rates"><div><span>Classe A</span><b>R$ 500</b></div><div><span>Classe B</span><b>R$ 400</b></div><div><span>Classe C</span><b>R$ 400</b></div></div></div>
+  </div>
+</div>
+</section>
+
+<section class="band" id="calculadora">
+<div class="wrap">
+  <h2>Calcule seu mês</h2>
+  <p class="soft">Toque no + e no − ou escolha um ritmo. O resultado muda na hora.</p>
+  <div class="calcbox">
+    <div>
+      <div class="grid" id="grid">
+        <span></span><span class="h">Classe A<small><span class="ct">Contrato </span>R$ 4.500</small></span><span class="h">Classe B<small><span class="ct">Contrato </span>R$ 3.500</small></span><span class="h">Classe C<small><span class="ct">Contrato </span>R$ 3.500</small></span>
+      </div>
+      <div class="chips" role="group" aria-label="Cenários prontos"><button class="chip" type="button" data-p="1" aria-pressed="false">Começando</button><button class="chip" type="button" data-p="2" aria-pressed="true">Ritmo bom</button><button class="chip" type="button" data-p="3" aria-pressed="false">Rede forte</button><button class="chip" type="button" data-p="0" aria-pressed="false">Zerar</button></div>
+      <p class="tiny">A: já vende na internet. B: vende em loja física ou atacado. C: MEI com loja física.</p>
+    </div>
+    <div class="res" aria-live="polite">
+      <small class="soft">Você recebe no mês</small>
+      <b class="num" id="total">R$ 0</b>
+      <div class="sbar" aria-hidden="true"><i class="o" id="bo"></i><i class="re" id="br"></i></div>
+      <div class="leg"><div><span><i style="background:var(--brasa)"></i>Captação própria</span><b id="so">R$ 0</b></div><div><span><i style="background:var(--fag)"></i>Reativação (5%)</span><b id="sr">R$ 0</b></div><div><span>Contratos fechados</span><b id="sn">0</b></div></div>
+      <div class="lvbox"><span class="fl" id="lvf">B</span><div style="flex:1"><b id="lvn">Nível Brasa</b><small id="lvt"></small><div class="lvb"><i id="lvb"></i></div></div></div>
+      <p class="nudge" id="nudge"></p>
+      <p class="tiny" style="margin:0">Simulação. O ganho depende dos contratos que de fato fecham; a Forja não promete renda.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+  <h2>Como funciona, do cadastro à primeira comissão</h2>
+  <ol class="steps">
+    <li><h3>Cadastro</h3><p>Você se inscreve, a gente conversa e aprova. Assina o termo de associado.</p></li>
+    <li><h3>Formação</h3><p>Uma aula curta sobre o serviço, os tipos de cliente e como a Forja fala.</p></li>
+    <li><h3>Seu link e seu lote</h3><p>No aplicativo: seu link de diagnóstico e, se quiser, um lote de reativação.</p></li>
+    <li><h3>Comissão</h3><p>Contrato fechado e primeira mensalidade paga: a comissão é sua.</p></li>
+  </ol>
+  <h3 style="margin-top:44px">O que você recebe ao entrar</h3>
+  <div class="got">
+    <div><i class="dot"></i><p><b>Aplicativo do associado</b><span>Leads, etapas, ganhos e nível num lugar só.</span></p></div>
+    <div><i class="dot"></i><p><b>Link próprio de diagnóstico</b><span>Quem entra por ele fica registrado no seu nome.</span></p></div>
+    <div><i class="dot"></i><p><b>Roteiros por tipo de cliente</b><span>O que falar com cada um, e o que evitar.</span></p></div>
+    <div><i class="dot"></i><p><b>Materiais com a marca Forja</b><span>Posts, apresentação e respostas prontas, já aprovados.</span></p></div>
+    <div><i class="dot"></i><p><b>Time no fechamento</b><span>A Forja faz o diagnóstico e a proposta com você.</span></p></div>
+    <div><i class="dot"></i><p><b>Grupo dos associados</b><span>Troca de experiência, casos e avisos em primeira mão.</span></p></div>
+  </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+  <h2>Quanto mais você forja, mais a Forja te devolve</h2>
+  <p class="soft">Três níveis. Você sobe com contratos fechados e nunca desce.</p>
+  <div class="levels">
+    <div class="lv"><span class="flame" style="background:var(--fag)"></span><h3>Fagulha</h3><p class="req">Ao entrar</p><ul><li>Seu link próprio</li><li>Lote de 20 leads de reativação</li><li>5% na reativação e até R$ 500 na captação própria</li></ul></div>
+    <div class="lv"><span class="flame" style="background:var(--brasa2)"></span><h3>Brasa</h3><p class="req">A partir de 3 contratos</p><ul><li>Lotes maiores e leads mais recentes</li><li>Comissão maior nas duas formas</li><li>Seu caso contado no grupo</li></ul></div>
+    <div class="lv"><span class="flame" style="background:var(--brasa)"></span><h3>Forja</h3><p class="req">A partir de 10 contratos</p><ul><li>Maior comissão do programa</li><li>Bônus enquanto o cliente fica</li><li>Conversa direta com os sócios</li></ul></div>
+  </div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap pact">
+  <div>
+    <h2>O nosso combinado</h2>
+    <p class="soft">A Forja tem um jeito de trabalhar, e é por isso que dá orgulho de levar o nome. Quem é associado leva esse jeito junto.</p>
+  </div>
+  <ul>
+    <li>A gente promete o processo, nunca faturamento nem prazo.</li>
+    <li>Você se apresenta como associado da Forja, com orgulho e com clareza.</li>
+    <li>Nada de lista comprada nem mensagem em massa. Conversa de verdade.</li>
+    <li>Preço é o da tabela. Desconto, só o time da Forja.</li>
+    <li>Os dados dos clientes ficam no aplicativo e são tratados com cuidado.</li>
+  </ul>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+  <h2>Perguntas que todo mundo faz</h2>
+  <details><summary>Preciso entender de marketplace?</summary><p>Não. Quem opera é o time da Forja. Você precisa conhecer gente que faz produto e querer conversar com ela. A formação te dá o resto.</p></details>
+  <details><summary>Tenho meta ou horário?</summary><p>Não. Você é associado, não funcionário. Trabalha no seu ritmo e ganha pelo que fecha.</p></details>
+  <details><summary>Quando eu recebo?</summary><p>Depois que o cliente assina e paga a primeira mensalidade. Tudo aparece no aplicativo.</p></details>
+  <details><summary>Quem eu posso trazer?</summary><p>Empresas com CNPJ e produto físico que já vendem: loja, marca, indústria, distribuidora. Quem ainda não tem CNPJ ou não vende também tem um caminho na Forja, e o aplicativo te mostra qual.</p></details>
+  <details><summary>E se o lead já tinha falado com a Forja?</summary><p>Lead que já está na nossa base não conta como seu. Por isso o link próprio: quem entra por ele fica no seu nome desde o primeiro clique.</p></details>
+</div>
+</section>
+
+<section class="band dark" id="entrar">
+<div class="wrap join">
+  <div>
+    <h2>Vem pra Forja</h2>
+    <p class="soft">Deixa seu contato. A gente te chama para uma conversa, explica tudo e, se fizer sentido para os dois, você entra na próxima turma de associados.</p>
+  </div>
+  <form id="f" novalidate>
+    <label for="nome">Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
+    <label for="zap">WhatsApp<input id="zap" name="zap" inputmode="tel" autocomplete="tel" required></label>
+    <label for="perfil">Você conversa com empresas como<select id="perfil" name="perfil"><option>Contador ou escritório contábil</option><option>Agência ou consultor</option><option>Fornecedor, representante ou transportadora</option><option>Lojista ou empresário</option><option>Outro</option></select></label>
+    <button class="btn" type="submit">Quero ser associado</button>
+    <div class="ok" id="ok" role="status">Protótipo: o cadastro ainda não envia dados. Na versão final, a Forja recebe seu contato aqui.</div>
+  </form>
+</div>
+</section>
+
+<footer class="band dark" style="padding-block:24px"><div class="wrap">forja · Programa de Associados · protótipo de dezembro de 2026. Nomes de empresas e de pessoas no aplicativo são exemplos.</div></footer>
+
+<script>
+{
+const brl=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+const T=[{k:'A',v:4500,own:500},{k:'B',v:3500,own:400},{k:'C',v:3500,own:400}];
+const PCT=.05;
+const P={0:{r:[0,0,0],o:[0,0,0]},1:{r:[0,1,1],o:[0,1,0]},2:{r:[1,1,0],o:[2,2,1]},3:{r:[2,3,1],o:[3,4,2]}};
+const grid=document.getElementById('grid');
+const row=(id,label,sub,vals)=>`<span class="r">${label}<small>${sub}</small></span>`+T.map((t,i)=>`<div><div class="stp"><button type="button" data-d="-1" data-t="${id}${t.k}" aria-label="Menos ${label} classe ${t.k}">−</button><input id="${id}${t.k}" type="number" inputmode="numeric" min="0" max="99" step="1" value="${vals[i]}" aria-label="${label} classe ${t.k}"><button type="button" data-d="1" data-t="${id}${t.k}" aria-label="Mais ${label} classe ${t.k}">+</button></div><span class="cv" id="v${id}${t.k}"></span></div>`).join('');
+grid.insertAdjacentHTML('beforeend',row('o','Captação própria','Comissão fixa por contrato',P[2].o)+row('r','Reativação','5% do valor do contrato',P[2].r));
+const $=id=>document.getElementById(id);
+const val=id=>Math.min(99,Math.max(0,Math.floor(+$(id).value||0)));
+const LV=[{n:'Fagulha',min:0,c:'var(--fag)'},{n:'Brasa',min:3,c:'var(--brasa2)'},{n:'Forja',min:10,c:'var(--brasa)'}];
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+let shown=0,raf=0;
+const count=to=>{cancelAnimationFrame(raf);if(still.matches){shown=to;$('total').textContent=brl(to);return}const from=shown,t0=performance.now();const step=now=>{const k=Math.min(1,(now-t0)/450),e=1-(1-k)**3;shown=from+(to-from)*e;$('total').textContent=brl(shown);if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+const upd=()=>{let r=0,o=0,n=0,nr=0,gain=0;
+T.forEach(t=>{const a=val('r'+t.k),b=val('o'+t.k);r+=a*t.v*PCT;o+=b*t.own;n+=a+b;nr+=a;gain+=a*(t.own-t.v*PCT);
+const vr=a*t.v*PCT,vo=b*t.own;$('vr'+t.k).innerHTML=a?'+ '+brl(vr):brl(t.v*PCT)+'<span class="ea"> cada</span>';$('vr'+t.k).className='cv'+(a?'':' z');$('vo'+t.k).innerHTML=b?'+ '+brl(vo):brl(t.own)+'<span class="ea"> cada</span>';$('vo'+t.k).className='cv'+(b?'':' z')});
+const tot=r+o;count(tot);$('sr').textContent=brl(r);$('so').textContent=brl(o);$('sn').textContent=n;
+$('bo').style.width=(tot?o/tot*100:0)+'%';$('br').style.width=(tot?r/tot*100:0)+'%';
+let i=0;LV.forEach((l,j)=>{if(n>=l.min)i=j});const L=LV[i],N=LV[i+1];
+$('lvf').textContent=L.n[0];$('lvf').style.background=L.c;$('lvn').textContent='Nível '+L.n;
+$('lvt').textContent=N?`${n} ${n===1?'contrato':'contratos'} · faltam ${N.min-n} para o nível ${N.n}`:`${n} contratos · você chegou ao topo do programa`;
+$('lvb').style.width=(N?(n-L.min)/(N.min-L.min)*100:100)+'%';
+const nu=$('nudge');
+if(nr>0){nu.style.display='block';nu.innerHTML=`Se ${nr===1?'essa reativação fosse um lead seu':'essas '+nr+' reativações fossem leads seus'}, você receberia <b>+ ${brl(gain)}</b> no mês.`}
+else if(n>0){nu.style.display='block';nu.innerHTML=`Cada lead A que você traz rende <b>R$ 500</b>. Um contrato a mais já muda o seu mês.`}
+else nu.style.display='none'};
+const unpress=()=>document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+grid.addEventListener('input',()=>{unpress();upd()});
+grid.addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const inp=$(b.dataset.t);inp.value=Math.min(99,Math.max(0,val(b.dataset.t)+(+b.dataset.d)));unpress();upd()});
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{const p=P[b.dataset.p];T.forEach((t,i)=>{$('r'+t.k).value=p.r[i];$('o'+t.k).value=p.o[i]});unpress();b.setAttribute('aria-pressed',b.dataset.p==='0'?'false':'true');upd()}));
+upd();
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+}
+</script>
+</body>
+</html>
