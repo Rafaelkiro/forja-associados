@@ -590,6 +590,13 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 .conq p{font-size:.75rem;color:var(--apoio)}.conq b{display:block;font:600 .8125rem Geist,sans-serif;color:var(--creme)}
 @media(max-width:900px){.mats{grid-template-columns:repeat(2,minmax(0,1fr))}.degs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.aulas,.cards4.c3{grid-template-columns:minmax(0,1fr)}.aula-dest{grid-template-columns:minmax(0,1fr)}.funil{grid-template-columns:repeat(3,minmax(0,1fr))}.degs{grid-template-columns:repeat(2,minmax(0,1fr))}.emp{grid-template-columns:30px minmax(0,1fr) auto}.emp .st{display:none}.tc-h{display:none}.tc-r{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.tc-r span:nth-child(2){grid-row:2}.tc-r span:nth-child(3){grid-row:2;justify-self:end}.tc-r .val{grid-row:1;grid-column:2}.graf{height:120px}}
+.faixa-ind{display:inline-flex;align-items:stretch;gap:0;margin-top:22px;border:1px solid rgba(240,138,60,.45);background:rgba(21,20,19,.6);max-width:100%}
+.faixa-ind span{display:flex;flex-direction:column;gap:2px;padding:10px 18px;font-size:.8125rem;color:var(--apoio);text-align:left}
+.faixa-ind b{font:400 1.5rem/1 "Bebas Neue",sans-serif;color:#7fcf73}
+.faixa-ind i{display:grid;place-items:center;padding:0 4px;font-style:normal;font-size:1.5rem;color:var(--fag)}
+.faixa-ind .fm{background:radial-gradient(ellipse 100% 120% at 100% 50%,rgba(240,138,60,.3),transparent 70%)}
+.faixa-ind .fm b{color:#fff;text-shadow:0 0 18px rgba(240,138,60,.7)}
+@media(max-width:600px){.faixa-ind{flex-direction:column;width:100%}.faixa-ind span{text-align:center;align-items:center}.faixa-ind i{transform:rotate(90deg);padding:0}}
 </style>
 <meta name="robots" content="noindex, nofollow">
 </head>
@@ -602,12 +609,13 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
   </div>
   <div class="abre">
     <p class="tag sobe">Programa de Associados Forja</p>
-    <h1 class="sobe sobe2">Uma indicação. <em>De <span class="nw">R$ 400</span> a <span class="nw">R$ 500</span> na sua conta.</em></h1>
+    <h1 class="sobe sobe2">Cada indicação que vira cliente: <em>de <span class="nw">R$ 400</span> a <span class="nw">R$ 1.000</span> na sua conta.</em></h1>
+    <div class="faixa-ind sobe sobe2"><span><b>R$ 400 a R$ 500</b>por indicação, desde o primeiro cliente</span><i aria-hidden="true">›</i><span class="fm"><b>R$ 1.000</b>por indicação no nível Mestre</span></div>
     <p class="lead sobe sobe3">Você não precisa de experiência, de produto nem de contatos: todo mês a Forja te entrega uma lista de empresas para abordar, com o script pronto. Você abre a conversa, o nosso time fecha com você e opera a conta. Quando a empresa vira cliente, você recebe.</p>
     <a class="botao sobe sobe3" href="#entrar">Quero ser associado <span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    <p class="nota">1 cliente seu por semana = até R$ 2.000 no mês. Simulação, não promessa.</p>
+    <p class="nota">1 indicação que vira cliente por semana = até R$ 2.000 no mês. Simulação, não promessa.</p>
     <div class="placar">
-      <div><b class="num g">R$ 400 a 500</b><small>por cliente que você traz</small></div>
+      <div><b class="num g">R$ 400 a 1.000</b><small>por cliente que você mesmo traz</small></div>
       <div><b class="num">5% a 10%</b><small>por cliente que você reativa</small></div>
       <div><b class="num">20 a 150</b><small>empresas por mês entregues pela Forja</small></div>
     </div>
