@@ -663,22 +663,22 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 
 /* Caminho até o Mestre */
 .rumo{background:radial-gradient(ellipse 70% 60% at 85% 100%,rgba(196,46,37,.28),transparent 70%),var(--carvao);border-top:1px solid var(--fio);overflow:hidden}
-.rm-esc{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end}
+.rm-esc{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.3fr);gap:12px;align-items:end}
 .rm-d{position:relative;display:flex;flex-direction:column;padding:18px 16px 20px;background:var(--carvao2);border:1px solid var(--fio);border-top:3px solid var(--cinza2)}
-.rm-d:nth-child(1){min-height:300px}.rm-d:nth-child(2){min-height:330px;border-top-color:#8a3a26}.rm-d:nth-child(3){min-height:360px;border-top-color:#b8442b}.rm-d:nth-child(4){min-height:390px;border-top-color:var(--brasa2)}
+.rm-d:nth-child(1){min-height:400px}.rm-d:nth-child(2){min-height:430px;border-top-color:#8a3a26}.rm-d:nth-child(3){min-height:460px;border-top-color:#b8442b}.rm-d:nth-child(4){min-height:490px;border-top-color:var(--brasa2)}
 .rm-d+.rm-d::before{content:"›";position:absolute;left:-12px;top:50%;width:12px;text-align:center;color:var(--fag);font-size:1.25rem;transform:translateY(-50%)}
 .rm-n{font:600 .6875rem Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
 .rm-d h3{margin-top:6px;font-size:1.375rem;letter-spacing:-.03em}
 .rm-lista{margin-top:auto;padding-top:18px}
 .rm-lista .num{display:block;font-size:3.25rem;color:var(--creme)}
-.rm-lista small{font-size:.75rem;color:var(--apoio)}
-.rm-com{display:flex;gap:10px;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(243,240,234,.16)}
-.rm-com span{display:flex;flex-direction:column;font-size:.6875rem;line-height:1.3;color:var(--cinza)}
+.rm-lista small{display:block;font-size:.75rem;line-height:1.35;color:var(--apoio)}
+.rm-com{display:flex;flex-direction:column;gap:8px;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(243,240,234,.16)}
+.rm-com span{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:7px;font-size:.6875rem;line-height:1.3;color:var(--cinza)}
 .rm-com b{font:400 1.25rem/1 "Bebas Neue",sans-serif;color:#7fcf73}
 .rm-como{margin-top:14px;padding:10px 12px;background:rgba(240,138,60,.08);border-left:2px solid var(--fag);font-size:.75rem;line-height:1.4;color:var(--apoio)}
 .rm-como b{display:block;font:600 .625rem Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--fag);margin-bottom:3px}
 .rm-como strong{color:var(--creme)}
-.rm-d.rm-top{min-height:440px;padding:20px 18px 22px;border:1px solid rgba(240,138,60,.7);border-top:3px solid var(--fag);background:linear-gradient(165deg,#C42E25 0%,#7a1a13 55%,#2a1210 100%);box-shadow:0 0 0 1px rgba(240,138,60,.25),0 20px 60px -10px rgba(196,46,37,.6)}
+.rm-d.rm-top{min-height:540px;padding:20px 18px 22px;border:1px solid rgba(240,138,60,.7);border-top:3px solid var(--fag);background:linear-gradient(165deg,#C42E25 0%,#7a1a13 55%,#2a1210 100%);box-shadow:0 0 0 1px rgba(240,138,60,.25),0 20px 60px -10px rgba(196,46,37,.6)}
 .rm-top .rm-n{color:#ffd2b8}
 .rm-top h3{font-size:1.625rem;color:#fff}
 .rm-top h3 em{font-style:normal;display:block;font-size:.9375rem;color:#ffd2b8;letter-spacing:0}
@@ -691,8 +691,13 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 .rm-top .rm-como{background:rgba(21,20,19,.35);border-left-color:#ffd27a;color:#f6ddd6}
 .rm-top .rm-como b{color:#ffd27a}
 .rm-top .rm-como strong{color:#fff}
-.rm-sempre{margin-top:10px;font:600 .75rem Geist,sans-serif;letter-spacing:.06em;color:#fff}
-.rm-sempre::before{content:"∞ ";color:#ffd27a;font-size:1rem}
+.rm-sempre{margin-top:12px;padding:12px 12px 12px 44px;position:relative;background:linear-gradient(135deg,rgba(255,210,122,.22),rgba(240,138,60,.08));border:1px solid rgba(255,210,122,.55)}
+.rm-sempre::before{content:"∞";position:absolute;left:10px;top:50%;transform:translateY(-50%);font:700 1.75rem/1 Geist,sans-serif;color:#ffd27a;text-shadow:0 0 14px rgba(255,210,122,.7)}
+.rm-sempre b{display:block;font:400 1.375rem/1 "Bebas Neue",sans-serif;letter-spacing:.03em;color:#ffd27a}
+.rm-sempre p{margin-top:4px;font-size:.75rem;line-height:1.4;color:#f6ddd6}
+.rm-sempre strong{color:#fff}
+.rm-rc{display:block;margin-bottom:4px;font:600 .625rem Geist,sans-serif!important;letter-spacing:.12em;text-transform:uppercase;color:var(--fag)!important}
+.rm-top .rm-rc{color:#ffd27a!important}
 .rm-bolso{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:1px;margin-top:28px;background:var(--fio);border:1px solid var(--fio)}
 .rm-bolso>*{background:var(--carvao2);padding:18px 20px}
 .rm-bt{display:flex;flex-direction:column;justify-content:center;font:600 .75rem Geist,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--fag);max-width:14ch}
@@ -704,7 +709,7 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 .rm-pe{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:22px;font-size:.875rem;color:var(--apoio)}
 .rm-pe a{color:var(--creme);font-weight:600;text-underline-offset:4px}
 @media(prefers-reduced-motion:no-preference){.rm-js .rm-d{opacity:0;transform:translateY(40px);transition:opacity .7s var(--saida),transform .9s var(--saida)}.rm-js.rm-vivo .rm-d{opacity:1;transform:none}.rm-js .rm-d:nth-child(2){transition-delay:.1s}.rm-js .rm-d:nth-child(3){transition-delay:.2s}.rm-js .rm-d:nth-child(4){transition-delay:.3s}.rm-js .rm-d:nth-child(5){transition-delay:.45s}}
-@media(max-width:980px){.rm-esc{grid-template-columns:1fr;gap:14px}.rm-d,.rm-d:nth-child(n),.rm-d.rm-top{min-height:0;display:grid;grid-template-columns:1fr auto;grid-template-areas:"n l" "h l" "c c" "w w" "s s";column-gap:16px;align-items:center;padding:16px 18px}.rm-n{grid-area:n}.rm-d h3{grid-area:h;margin-top:2px}.rm-lista{grid-area:l;margin:0;padding:0;text-align:right}.rm-lista .num,.rm-top .rm-lista .num{font-size:2.75rem}.rm-com{grid-area:c}.rm-como{grid-area:w;margin-top:10px}.rm-sempre{grid-area:s}.rm-d+.rm-d::before{content:"⌄";left:50%;top:-15px;transform:translateX(-50%);width:auto;line-height:1}.rm-d.rm-top{margin-top:26px;padding-top:30px}.rm-x{top:-20px;right:auto;left:18px;font-size:1.75rem}.rm-bolso{grid-template-columns:1fr}.rm-bt{max-width:none}}
+@media(max-width:980px){.rm-esc{grid-template-columns:1fr;gap:14px}.rm-com{flex-direction:row;gap:12px}.rm-com span{flex-direction:column;align-items:flex-start}.rm-d,.rm-d:nth-child(n),.rm-d.rm-top{min-height:0;display:grid;grid-template-columns:1fr auto;grid-template-areas:"n l" "h l" "c c" "w w" "s s";column-gap:16px;align-items:center;padding:16px 18px}.rm-n{grid-area:n}.rm-d h3{grid-area:h;margin-top:2px}.rm-lista{grid-area:l;margin:0;padding:0;text-align:right}.rm-lista .num,.rm-top .rm-lista .num{font-size:2.75rem}.rm-com{grid-area:c}.rm-como{grid-area:w;margin-top:10px}.rm-sempre{grid-area:s}.rm-d+.rm-d::before{content:"⌄";left:50%;top:-15px;transform:translateX(-50%);width:auto;line-height:1}.rm-d.rm-top{margin-top:26px;padding-top:30px}.rm-x{top:-20px;right:auto;left:18px;font-size:1.75rem}.rm-bolso{grid-template-columns:1fr}.rm-bt{max-width:none}}
 @media(min-width:600px) and (max-width:980px){.rm-d,.rm-d:nth-child(n),.rm-d.rm-top{grid-template-columns:1fr 1.3fr auto;grid-template-areas:"n w l" "h w l" "c w l" "s s s";column-gap:20px}.rm-como{margin:0}.rm-com{border-top:0;padding-top:4px;margin-top:6px}.rm-bolso{grid-template-columns:repeat(3,minmax(0,1fr))}.rm-bt{grid-column:1/-1}}
 </style>
 </head>
@@ -742,26 +747,26 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
   <p class="lead">Cada contrato que você fecha te leva um degrau acima: a lista cresce, a comissão aumenta e o nível <strong style="color:var(--creme)">nunca desce</strong>. Subiu, é seu.</p>
   <ol class="rm-esc">
     <li class="rm-d"><span class="rm-n">Nível 1</span><h3>Fagulha</h3>
-      <div class="rm-lista"><b class="num">20</b><small>empresas por mês</small></div>
-      <div class="rm-com"><span><b>R$ 250</b>da lista</span><span><b>R$ 500</b>seu cliente</span></div>
+      <div class="rm-lista"><small class="rm-rc">Você recebe uma lista com</small><b class="num">20</b><small>empresas por mês para abordar</small></div>
+      <div class="rm-com"><span><b>R$ 250</b>por contrato da lista</span><span><b>R$ 500</b>por cliente seu</span></div>
       <p class="rm-como"><b>Como chegar</b>Liberado <strong>no dia da inscrição</strong></p></li>
     <li class="rm-d"><span class="rm-n">Nível 2</span><h3>Brasa</h3>
-      <div class="rm-lista"><b class="num">40</b><small>empresas por mês</small></div>
-      <div class="rm-com"><span><b>R$ 250</b>da lista</span><span><b>R$ 500</b>seu cliente</span></div>
+      <div class="rm-lista"><small class="rm-rc">Você recebe uma lista com</small><b class="num">40</b><small>empresas por mês para abordar</small></div>
+      <div class="rm-com"><span><b>R$ 250</b>por contrato da lista</span><span><b>R$ 500</b>por cliente seu</span></div>
       <p class="rm-como"><b>Como chegar</b>Feche <strong>o 1º contrato</strong>, da lista ou seu</p></li>
     <li class="rm-d"><span class="rm-n">Nível 3</span><h3>Chama</h3>
-      <div class="rm-lista"><b class="num">80</b><small>empresas por mês</small></div>
-      <div class="rm-com"><span><b>R$ 250</b>da lista</span><span><b>R$ 500</b>seu cliente</span></div>
+      <div class="rm-lista"><small class="rm-rc">Você recebe uma lista com</small><b class="num">80</b><small>empresas por mês para abordar</small></div>
+      <div class="rm-com"><span><b>R$ 250</b>por contrato da lista</span><span><b>R$ 500</b>por cliente seu</span></div>
       <p class="rm-como"><b>Como chegar</b>Mais <strong>4 da lista</strong> ou <strong>2 seus</strong></p></li>
     <li class="rm-d"><span class="rm-n">Nível 4</span><h3>Forja</h3>
-      <div class="rm-lista"><b class="num">100</b><small>empresas por mês</small></div>
-      <div class="rm-com"><span><b>R$ 250</b>da lista</span><span><b>R$ 500</b>seu cliente</span></div>
+      <div class="rm-lista"><small class="rm-rc">Você recebe uma lista com</small><b class="num">100</b><small>empresas por mês para abordar</small></div>
+      <div class="rm-com"><span><b>R$ 250</b>por contrato da lista</span><span><b>R$ 500</b>por cliente seu</span></div>
       <p class="rm-como"><b>Como chegar</b>Mais <strong>8 da lista</strong> ou <strong>4 seus</strong></p></li>
     <li class="rm-d rm-top"><span class="rm-x" aria-label="o dobro">2×</span><span class="rm-n">Nível 5 · o topo</span><h3>Mestre <em>da Forja</em></h3>
-      <div class="rm-lista"><b class="num">150</b><small>empresas por mês</small></div>
-      <div class="rm-com"><span><b>R$ 500</b><s>antes R$ 250</s>da lista</span><span><b>R$ 1.000</b><s>antes R$ 500</s>seu cliente</span></div>
+      <div class="rm-lista"><small class="rm-rc">Você recebe uma lista com</small><b class="num">150</b><small>empresas por mês para abordar</small></div>
+      <div class="rm-com"><span><b>R$ 500</b><s>antes R$ 250</s>por contrato da lista</span><span><b>R$ 1.000</b><s>antes R$ 500</s>por cliente seu</span></div>
       <p class="rm-como"><b>Como chegar</b><strong>10+ contratos por mês, 2 meses seguidos</strong> (lista e seus somados), em qualquer momento</p>
-      <p class="rm-sempre">Desbloqueou, é seu para sempre</p></li>
+      <div class="rm-sempre"><b>Ativo para sempre</b><p>Virou Mestre, fica Mestre. A lista de 150 empresas e o dobro por contrato <strong>são seus para sempre</strong>, mesmo num mês mais fraco.</p></div></li>
   </ol>
   <div class="rm-bolso">
     <p class="rm-bt">O que o Mestre muda no seu bolso</p>
@@ -844,7 +849,7 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
   <p class="tag">Recompensas</p>
   <h2>Bateu a meta, a sua lista cresce. <em>E a sua comissão também.</em></h2>
   <p class="lead">Você recebe 20 empresas novas todo mês, e cada meta batida libera empresas de bônus na hora, sem esperar o mês virar. Mais empresas para abordar, mais contratos fechados, mais comissão no seu bolso. E no nível máximo, a comissão da lista <strong style="color:var(--creme)">dobra de R$ 250 para R$ 500</strong>.</p>
-  <div class="cresce"><div><span>Lista</span><b class="num">20 → 150</b><small>empresas por mês</small></div><div><span>Comissão da lista</span><b class="num">R$ 250 → 500</b><small>por contrato fechado da lista</small></div></div>
+  <div class="cresce"><div><span>Lista</span><b class="num">20 → 150</b><small>empresas por mês para abordar</small></div><div><span>Comissão da lista</span><b class="num">R$ 250 → 500</b><small>por contrato fechado da lista</small></div></div>
   <div class="garante">
     <div class="g-num">
       <span class="g-tag">Todo associado recebe</span>
