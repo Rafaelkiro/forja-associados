@@ -599,6 +599,39 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 @media(max-width:600px){.faixa-ind{flex-direction:column;width:100%}.faixa-ind span{text-align:center;align-items:center}.faixa-ind i{transform:rotate(90deg);padding:0}}
 .igual{margin-top:10px;font-size:.8125rem;color:var(--apoio)}
 .faixa-ind span+span{border-left:1px solid rgba(240,138,60,.25)}
+.cnv{display:grid;gap:12px;margin-top:6px;padding-top:16px;border-top:1px solid var(--fio)}
+.cnv-lab{font:600 .6875rem Geist,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--fag)}
+.cnv-atual{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border:1px solid rgba(240,138,60,.55);background:radial-gradient(ellipse 80% 120% at 100% 50%,rgba(240,138,60,.25),transparent 70%),rgba(196,46,37,.12)}
+.cnv-atual b{display:block;font:600 1.25rem/1.15 Geist,sans-serif;letter-spacing:-.02em;color:#fff}
+.cnv-atual small{font-size:.75rem;color:var(--apoio)}
+.cnv-atual .num{font-size:2.75rem;line-height:.9;color:#fff;text-align:right;text-shadow:0 0 20px rgba(240,138,60,.6)}
+.cnv-atual .num small{display:block;font:500 .6875rem Montserrat,sans-serif;color:var(--apoio);text-shadow:none}
+.cnv-trilha{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.cnv-trilha::before{content:"";position:absolute;top:11px;left:10%;right:10%;height:2px;background:rgba(243,240,234,.12)}
+.cnv-trilha div{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;text-align:center}
+.cnv-trilha i{width:24px;height:24px;display:grid;place-items:center;font:600 .6875rem Geist,sans-serif;font-style:normal;background:#1d1b19;border:1px solid var(--fio);color:var(--cinza);margin-bottom:3px}
+.cnv-trilha .tok i{background:var(--brasa);border-color:var(--brasa);color:#fff}
+.cnv-trilha .tat i{background:var(--fag);border-color:var(--fag);color:#2a1407;box-shadow:0 0 0 3px rgba(240,138,60,.25),0 0 14px rgba(240,138,60,.8)}
+.cnv-trilha .rota i{border-color:var(--fag);color:var(--fag);border-style:dashed}
+.cnv-trilha b{font:600 .6875rem Geist,sans-serif;color:var(--apoio)}
+.cnv-trilha .tok b,.cnv-trilha .tat b{color:var(--creme)}
+.cnv-trilha small{font:400 .875rem/1 "Bebas Neue",sans-serif;color:var(--cinza)}
+.cnv-prox{padding:12px 14px;border:1px dashed rgba(243,240,234,.2)}
+.cnv-prox p{margin-top:4px;font-size:.8125rem;color:var(--apoio)}.cnv-prox p b{color:#fff}
+.cnv-ou{display:flex;align-items:center;gap:10px;margin-top:8px}
+.cnv-ou span{flex:1;display:flex;align-items:baseline;gap:6px;padding:8px 10px;background:rgba(243,240,234,.05);font-size:.75rem;color:var(--apoio)}
+.cnv-ou .num{font-size:1.5rem;color:#7fcf73}
+.cnv-ou em{font-style:normal;font-size:.75rem;color:var(--cinza)}
+.cnv-mestre{padding:12px 14px;border:1px solid rgba(240,138,60,.35);background:rgba(240,138,60,.06)}
+.cnv-mestre.on{border-color:#7fcf73;background:rgba(58,122,51,.14)}
+.cnv-mt{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.cnv-mt b{font:400 1.25rem/1 "Bebas Neue",sans-serif;color:#fff}
+.cnv-mestre .pg i::after{background:linear-gradient(90deg,var(--brasa2),var(--fag))}
+.cnv-mestre.on .pg i::after{background:#7fcf73}
+.cnv-mestre p{margin-top:8px;font-size:.8125rem;line-height:1.45;color:var(--apoio)}
+.cnv-mestre strong{color:#fff}
+@media(max-width:340px){.cnv-ou{flex-direction:column;align-items:stretch}.cnv-ou em{text-align:center}}
+@media(max-width:420px){.cnv-trilha b{font-size:.5625rem}}
 </style>
 <meta name="robots" content="noindex, nofollow">
 </head>
@@ -683,7 +716,7 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
       <small id="det"></small>
       <div class="ano"><small>Em 12 meses nesse ritmo</small><b id="ano">R$ 0</b></div>
       <div class="vmestre"><div class="vm-top"><span class="vm-tag">No nível Mestre</span><span class="vm-mais" id="vmx">+R$ 0 por mês</span></div><b class="num" id="vm">R$ 0</b><small id="vmd">com os mesmos contratos</small><div class="vm-ano"><small>Em 12 meses no Mestre</small><b id="vma">R$ 0</b></div></div>
-      <div class="nivel"><div class="quad" id="nq" aria-hidden="true"></div><p id="nt"></p></div>
+      <div class="cnv" id="nt"></div>
       <p class="aviso">Simulação. Você recebe pelos contratos que de fato fecham; a Forja não promete renda.</p>
     </div>
   </div>
@@ -917,12 +950,12 @@ const upd=()=>{let tot=0,tm=0,n=0,r=0,o=0;L.forEach((l,i)=>{const q=val(i);tot+=
  $('vm').textContent=brl(tm);$('vma').textContent=brl(tm*12);$('vmx').textContent='+'+brl(tm-tot)+' por mês';$('vmd').textContent=n?`com os mesmos ${n} ${n===1?'contrato':'contratos'}${tm>2*tot?', mais que o dobro':', o dobro'}`:'com os mesmos contratos';
  $('det').textContent=n?`${n} ${n===1?'contrato fechado':'contratos fechados'} no mês`:'Ajuste os números ao lado';
  let k=-1;METAS.forEach((m,j)=>{if(r>=m.r||o>=m.o)k=j});
- $('nq').innerHTML=[0,1,2,3,4].map(j=>j===4?`<i class="${n>=MESTRE?'a':''}"></i>`:`<i class="${j<=k+1?(j?'a':'f'):''}"></i>`).join('');
- const nx=METAS[k+1];
- let t=k<0?'Você segue com a lista de <strong>20 empresas</strong>.':`Você chega ao nível <strong>${METAS[k].n}</strong> e o bônus entra na hora. No mês seguinte, a lista já começa com <strong>${METAS[k].l} empresas</strong>.`;
- if(nx){const fr=nx.r-r,fo=nx.o-o;t+=` Para chegar à de ${nx.l}: mais ${fr} da lista ou ${fo} ${fo===1?'seu':'seus'}.`}else t+=' A lista de 150 é do Mestre da Forja.';
- t+=n>=MESTRE?' Repetindo 10 ou mais no mês seguinte, você vira <strong>Mestre da Forja</strong>: 150 empresas por mês, R$ 500 por contrato da lista e R$ 1.000 por cliente que você mesmo traz, para sempre.':` Com ${MESTRE-n} ${MESTRE-n===1?'contrato':'contratos'} a mais no mês, você entra na rota do Mestre da Forja (150 empresas, R$ 500 por contrato da lista e R$ 1.000 por cliente que você mesmo traz, para sempre).`;
- $('nt').innerHTML=t};
+ const NV=[{n:'Fagulha',l:20},...METAS.map(m=>({n:m.n,l:m.l})),{n:'Mestre',l:150}],cur=k+1,nx=METAS[k+1];
+ const trilha=NV.map((v,j)=>`<div class="${j<cur?'tok':j===cur?'tat':j===4&&n>=MESTRE?'rota':''}"><i>${j<cur?'✓':j+1}</i><b>${v.n}</b><small>${v.l}</small></div>`).join('');
+ const prox=nx?`<div class="cnv-prox"><span class="cnv-lab">Próximo: nível ${k+3}, ${nx.n}</span><p>Lista de <b>${nx.l} empresas</b> por mês. Falta fechar:</p><div class="cnv-ou"><span><b class="num">+${nx.r-r}</b>da lista</span><em>ou</em><span><b class="num">+${nx.o-o}</b>${nx.o-o===1?'cliente seu':'clientes seus'}</span></div></div>`:`<div class="cnv-prox"><span class="cnv-lab">Você chegou ao nível 4</span><p>Daqui, o próximo passo é o <b>Mestre da Forja</b>.</p></div>`;
+ const pm=Math.min(n,MESTRE);
+ const mestre=`<div class="cnv-mestre${n>=MESTRE?' on':''}"><div class="cnv-mt"><span class="vm-tag">Rota do Mestre</span><b>${pm} de ${MESTRE}</b></div><div class="pg"><i style="--w:${pm/MESTRE*100}%"></i></div><p>${n>=MESTRE?'Você bateu os 10 no mês. <strong>Repita no mês seguinte e vire Mestre da Forja</strong>: 150 empresas por mês, R$ 500 por contrato da lista e R$ 1.000 por cliente que você mesmo traz, para sempre.':`Feche mais <strong>${MESTRE-n} ${MESTRE-n===1?'contrato':'contratos'}</strong> no mês, e repita no mês seguinte, para virar Mestre: 150 empresas, R$ 500 na lista e R$ 1.000 por cliente seu, para sempre.`}</p></div>`;
+ $('nt').innerHTML=`<span class="cnv-lab">Com esse ritmo, você chega ao</span><div class="cnv-atual"><div><b>Nível ${cur+1} · ${NV[cur].n}</b><small>${cur?'O bônus entra na hora e o mês seguinte começa nesse nível.':'Seu nível de entrada.'}</small></div><span class="num">${NV[cur].l}<small>empresas/mês</small></span></div><div class="cnv-trilha">${trilha}</div>${prox}${mestre}`};
 const solta=()=>document.querySelectorAll('.ritmos button').forEach(b=>b.setAttribute('aria-pressed','false'));
 $('linhas').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const i=+b.dataset.i;$(L[i].id).value=Math.min(99,Math.max(0,val(i)+(+b.dataset.d)));solta();upd()});
 $('linhas').addEventListener('input',()=>{solta();upd()});
