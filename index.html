@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Associados Forja</title>
@@ -591,12 +592,22 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 @media(max-width:900px){.mats{grid-template-columns:repeat(2,minmax(0,1fr))}.degs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.aulas,.cards4.c3{grid-template-columns:minmax(0,1fr)}.aula-dest{grid-template-columns:minmax(0,1fr)}.funil{grid-template-columns:repeat(3,minmax(0,1fr))}.degs{grid-template-columns:repeat(2,minmax(0,1fr))}.emp{grid-template-columns:30px minmax(0,1fr) auto}.emp .st{display:none}.tc-h{display:none}.tc-r{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.tc-r span:nth-child(2){grid-row:2}.tc-r span:nth-child(3){grid-row:2;justify-self:end}.tc-r .val{grid-row:1;grid-column:2}.graf{height:120px}}
 .faixa-ind{display:inline-flex;align-items:stretch;gap:0;margin-top:22px;border:1px solid rgba(240,138,60,.45);background:rgba(21,20,19,.6);max-width:100%}
-.faixa-ind span{display:flex;flex-direction:column;gap:2px;padding:10px 18px;font-size:.8125rem;color:var(--apoio);text-align:left}
+.faixa-ind span{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:10px 18px;font-size:.8125rem;color:var(--apoio);text-align:left}
 .faixa-ind b{font:400 1.5rem/1 "Bebas Neue",sans-serif;color:#7fcf73}
-.faixa-ind i{display:grid;place-items:center;padding:0 4px;font-style:normal;font-size:1.5rem;color:var(--fag)}
-.faixa-ind .fm{background:radial-gradient(ellipse 100% 120% at 100% 50%,rgba(240,138,60,.3),transparent 70%)}
-.faixa-ind .fm b{color:#fff;text-shadow:0 0 18px rgba(240,138,60,.7)}
-@media(max-width:600px){.faixa-ind{flex-direction:column;width:100%}.faixa-ind span{text-align:center;align-items:center}.faixa-ind i{transform:rotate(90deg);padding:0}}
+.faixa-ind > i{display:grid;place-items:center;padding:0 4px;font-style:normal;font-size:1.5rem;color:var(--fag)}
+.faixa-ind .fm{display:flex;flex-direction:column;gap:10px;padding:14px 20px;text-align:left;background:radial-gradient(ellipse 110% 130% at 100% 50%,rgba(240,138,60,.38),rgba(196,46,37,.12) 60%,transparent 85%);border-left:1px solid rgba(240,138,60,.45);position:relative}
+.fm-top{display:flex;align-items:center;gap:12px}
+.fm-x{font:400 2.75rem/1 "Bebas Neue",sans-serif;color:#fff;background:linear-gradient(135deg,#F08A3C,#C42E25);padding:6px 10px 2px;box-shadow:0 0 24px rgba(240,138,60,.55)}
+.fm-top em{display:block;font-style:normal;font-size:.6875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--fag)}
+.faixa-ind .fm-top b{font:400 1.5rem/1.05 "Bebas Neue",sans-serif;color:#fff;text-shadow:0 0 18px rgba(240,138,60,.6)}
+.fm-l{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.fm-l li{display:grid;grid-template-columns:1fr auto auto auto;align-items:baseline;gap:8px;font-size:.8125rem;color:var(--apoio)}
+.fm-l small{font-size:.8125rem}
+.fm-l s{font:400 1.125rem/1 "Bebas Neue",sans-serif;color:#8C8780;text-decoration-color:#E2584C;text-decoration-thickness:2px}
+.fm-l i{font-style:normal;color:var(--fag)}
+.faixa-ind .fm-l b{font:400 1.75rem/1 "Bebas Neue",sans-serif;color:#7fcf73;text-shadow:0 0 14px rgba(127,207,115,.35)}
+.fm-p{margin:0;font-size:.75rem;font-weight:600;color:#F3F0EA;opacity:.85}
+@media(max-width:600px){.faixa-ind{flex-direction:column;width:100%}.faixa-ind span{text-align:center;align-items:center}.faixa-ind > i{transform:rotate(90deg);padding:0}.faixa-ind .fm{border-left:0;border-top:1px solid rgba(240,138,60,.45)}.fm-top{justify-content:center}.fm-l li{text-align:left}.fm-p{text-align:center}}
 .igual{margin-top:10px;font-size:.8125rem;color:var(--apoio)}
 .faixa-ind span+span{border-left:1px solid rgba(240,138,60,.25)}
 .cnv{display:grid;gap:12px;margin-top:6px;padding-top:16px;border-top:1px solid var(--fio)}
@@ -650,7 +661,6 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
 .prova.um .pv-nums{grid-template-columns:minmax(0,1fr)}
 .prova.um .num{font-size:clamp(3rem,6vw,4.5rem)!important}
 </style>
-<meta name="robots" content="noindex, nofollow">
 </head>
 <body>
 
@@ -662,7 +672,7 @@ footer .in2{max-width:1180px;margin-inline:auto;display:flex;justify-content:spa
   <div class="abre">
     <p class="tag sobe">Seja um associado Forja</p>
     <h1 class="sobe sobe2">Cada cliente que você fecha: <em>de <span class="nw">R$ 250</span> a <span class="nw">R$ 1.000</span> na sua conta.</em></h1>
-    <div class="faixa-ind sobe sobe2"><span><b>R$ 250</b>por empresa da lista que você fecha</span><span><b>R$ 500</b>por cliente que você mesmo traz</span><i aria-hidden="true">›</i><span class="fm"><b>O dobro</b>no nível Mestre: R$ 500 e R$ 1.000</span></div>
+    <div class="faixa-ind sobe sobe2"><span><b>R$ 250</b>por empresa da lista que você fecha</span><span><b>R$ 500</b>por cliente que você mesmo traz</span><i aria-hidden="true">›</i><div class="fm"><div class="fm-top"><strong class="fm-x">2×</strong><div><em>Nível Mestre</em><b>O dobro em cada contrato</b></div></div><ul class="fm-l"><li><small>Por empresa da lista</small><s>R$ 250</s><i aria-hidden="true">→</i><b>R$ 500</b></li><li><small>Por cliente que você traz</small><s>R$ 500</s><i aria-hidden="true">→</i><b>R$ 1.000</b></li></ul><p class="fm-p">Desbloqueou, é seu para sempre.</p></div></div>
     <p class="lead sobe sobe3">Você não precisa de experiência, de produto nem de contatos: todo mês a Forja te entrega uma lista de empresas para abordar, com o script pronto. Você abre a conversa, o nosso time fecha com você e opera a conta. Quando a empresa vira cliente, você recebe.</p>
     <a class="botao sobe sobe3" href="#entrar">Quero ser associado <span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <p class="nota">1 indicação que vira cliente por semana = até R$ 2.000 no mês. Simulação, não promessa.</p>
